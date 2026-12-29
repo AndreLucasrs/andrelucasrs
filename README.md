@@ -6,8 +6,9 @@ Engenheiro de Software Sênior no [Mercado Livre](https://www.mercadolivre.com.b
 
 ## Projetos em destaque
 
-- **[orca-software-factory](https://github.com/AndreLucasrs/orca-software-factory)**: transforma um card numa PR em rascunho usando agentes no [Orca](https://github.com/stablyai/orca). Quem revisa é de outra família de modelo, e o gate roda do branch base. Tem também um [plugin](https://github.com/AndreLucasrs/orca-software-factory-plugin) com painel dentro do Orca.
-- **[delivery-lens](https://github.com/AndreLucasrs/delivery-lens)**: relatório visual do que foi entregue entre duas revisões do git, com HTML offline e diagramas Excalidraw. Põe o pedido ao lado da entrega. O factory gera um ao fim de cada job.
+- **[orca-software-factory](https://github.com/AndreLucasrs/orca-software-factory)**: CLI que transforma um card numa PR em rascunho usando agentes no [Orca](https://github.com/stablyai/orca). Quem revisa é de outra família de modelo, e o gate roda do branch base.
+- **Software Factory**: plugin do Orca com o painel da fábrica, para ver os jobs, responder às decisões e iniciar jobs novos. [orca.dev](https://orca.dev/plugins/andrelucasrs/orca-software-factory-plugin) · [Abrir no Orca](https://orca.dev/plugins/andrelucasrs.software-factory?catalog=community) · [GitHub](https://github.com/AndreLucasrs/orca-software-factory-plugin)
+- **Delivery Lens**: relatório visual do que foi entregue entre duas revisões do git, com HTML offline e diagramas Excalidraw. Põe o pedido ao lado da entrega, e a fábrica gera um ao fim de cada job. [orca.dev](https://orca.dev/plugins/AndreLucasrs/delivery-lens) · [Abrir no Orca](https://orca.dev/plugins/andrelucasrs.delivery-lens?catalog=community) · [GitHub](https://github.com/AndreLucasrs/delivery-lens)
 - **[aegis4j](https://github.com/AndreLucasrs/aegis4j)**: lib Java/Kotlin pra colocar agentes de IA em produção, com guardrails, skills com progressive disclosure, RAG, cliente MCP e roteamento de modelo, sem depender de framework de IA de terceiro.
 - **[cronos](https://github.com/AndreLucasrs/cronos)**: app de cronograma de projetos que usa o aegis4j inteiro (guardrails, skills, RAG, roteamento e MCP), com testes de ponta a ponta.
 - **[shine-tecnologia](https://github.com/AndreLucasrs/shine-tecnologia)**: meu site pessoal, com projetos e blog. Next.js + Tailwind.
